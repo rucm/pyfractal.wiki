@@ -1,6 +1,6 @@
 # Fractal Viewer 取扱説明書
 
-![メイン画面](https://github.com/rucm/fractal/wiki/images/main.jpg)
+![メイン画面](https://github.com/rucm/pyfractal/wiki/images/main.jpg)
 
 ## 概要
 マンデルブロ集合やジュリア集合を描画するプログラムです。マンデルブロ集合とジュリア集合に関する詳しい解説は[こちら](https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%B3%E3%83%87%E3%83%AB%E3%83%96%E3%83%AD%E9%9B%86%E5%90%88)をご覧ください。
@@ -39,8 +39,8 @@
 ## ギャラリー
 どんな模様が描かれるのか、いくつか用意してみました。このほかにも各種パラメータを変更することでいろいろな模様を見ることが出来るのでぜひ探してみてください。
 
-![julia2](https://github.com/rucm/fractal/wiki/images/julia2_param.jpg)
+![julia2](https://github.com/rucm/pyfractal/wiki/images/julia2_param.jpg)
 
-![julia3](https://github.com/rucm/fractal/wiki/images/julia3_param.jpg)
+![julia3](https://github.com/rucm/pyfractal/wiki/images/julia3_param.jpg)
 
-![julia4](https://github.com/rucm/fractal/wiki/images/julia4_param.jpg)
+![julia4](https://github.com/rucm/pyfractal/wiki/images/julia4_param.jpg)
